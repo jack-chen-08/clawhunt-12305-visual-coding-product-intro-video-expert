@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: T01 规格 = 30fps × 60s = 1800 帧，10 镜首尾相接、帧区间无缝
+ok 1 - T01 规格 = 30fps × 60s = 1800 帧，10 镜首尾相接、帧区间无缝
+  ---
+  duration_ms: 2.7519
+  type: 'test'
+  ...
+# Subtest: T02 帧-时间一一映射：frame = round(t×30)，帧 1799 → t=59.967，不存在第 1800 帧
+ok 2 - T02 帧-时间一一映射：frame = round(t×30)，帧 1799 → t=59.967，不存在第 1800 帧
+  ---
+  duration_ms: 2.6723
+  type: 'test'
+  ...
+# Subtest: T03 progress 线性：帧 0 → 0、帧 900 → 0.5、帧 1799 → 0.9994
+ok 3 - T03 progress 线性：帧 0 → 0、帧 900 → 0.5、帧 1799 → 0.9994
+  ---
+  duration_ms: 0.407
+  type: 'test'
+  ...
+# Subtest: T04 转场 0.5s = 15 帧，三类轮转 + wipe 方向交替（第 3 界 ltr / 第 6 界 ttb / 第 9 界 ltr）
+ok 4 - T04 转场 0.5s = 15 帧，三类轮转 + wipe 方向交替（第 3 界 ltr / 第 6 界 ttb / 第 9 界 ltr）
+  ---
+  duration_ms: 0.5104
+  type: 'test'
+  ...
+# Subtest: T05 卖点阈值 = 0.08 + 0.18·i
+ok 5 - T05 卖点阈值 = 0.08 + 0.18·i
+  ---
+  duration_ms: 0.2384
+  type: 'test'
+  ...
+# Subtest: T06 S2 三卖点逐个出现：帧 120→0、135→1、188→2、200→3
+ok 6 - T06 S2 三卖点逐个出现：帧 120→0、135→1、188→2、200→3
+  ---
+  duration_ms: 0.1656
+  type: 'test'
+  ...
+# Subtest: T07 S9 四卖点取遍 0/1/2/3/4 且主数字滚动：local 0.08→0、0.26→600
+ok 7 - T07 S9 四卖点取遍 0/1/2/3/4 且主数字滚动：local 0.08→0、0.26→600
+  ---
+  duration_ms: 1.616
+  type: 'test'
+  ...
+# Subtest: T08 双字幕轨：10 条首尾相接覆盖 0–60s，任一时刻每条轨至多一条、无空档、中英各非空且互不相同
+ok 8 - T08 双字幕轨：10 条首尾相接覆盖 0–60s，任一时刻每条轨至多一条、无空档、中英各非空且互不相同
+  ---
+  duration_ms: 1.8712
+  type: 'test'
+  ...
+# Subtest: T09 SRT 导出两份：各 10 条、时间码格式 00:00:00,000 --> 00:00:04,000、含逐字文本
+ok 9 - T09 SRT 导出两份：各 10 条、时间码格式 00:00:00,000 --> 00:00:04,000、含逐字文本
+  ---
+  duration_ms: 0.6832
+  type: 'test'
+  ...
+# Subtest: T10 放电曲线数据：60 行、0 分钟 600W/26℃、59 分钟 240W/50℃、功率单调不增、温度单调不减
+ok 10 - T10 放电曲线数据：60 行、0 分钟 600W/26℃、59 分钟 240W/50℃、功率单调不增、温度单调不减
+  ---
+  duration_ms: 0.6533
+  type: 'test'
+  ...
+# Subtest: T11 双轴坐标纯映射：功率走左轴、温度走右轴，四角与中点可复算
+ok 11 - T11 双轴坐标纯映射：功率走左轴、温度走右轴，四角与中点可复算
+  ---
+  duration_ms: 0.4701
+  type: 'test'
+  ...
+# Subtest: T12 确定性粒子：18 个、(i, frame) 的纯函数、同帧深等、异帧不等、坐标 ∈ [0,1)
+ok 12 - T12 确定性粒子：18 个、(i, frame) 的纯函数、同帧深等、异帧不等、坐标 ∈ [0,1)
+  ---
+  duration_ms: 0.5466
+  type: 'test'
+  ...
+# Subtest: T13 确定性指纹固定：帧 0=d8b191e1、帧 900=0c0c2df7、帧 1799=29d7c0a7，整条时间轴=6a0ea17e
+ok 13 - T13 确定性指纹固定：帧 0=d8b191e1、帧 900=0c0c2df7、帧 1799=29d7c0a7，整条时间轴=6a0ea17e
+  ---
+  duration_ms: 20.1368
+  type: 'test'
+  ...
+# Subtest: T14 相邻帧指纹互不相同（防「整片静止」假通过）
+ok 14 - T14 相邻帧指纹互不相同（防「整片静止」假通过）
+  ---
+  duration_ms: 16.9849
+  type: 'test'
+  ...
+# Subtest: T15 纯函数：同 t 两次 stateAt 深等；stateOfFrame 是 stateAt(f/FPS) 的别名
+ok 15 - T15 纯函数：同 t 两次 stateAt 深等；stateOfFrame 是 stateAt(f/FPS) 的别名
+  ---
+  duration_ms: 0.6827
+  type: 'test'
+  ...
+# Subtest: T16 合规口径逐字：噪音/循环带「（实验室）」，脚注逐字，参数与 CSV 一致，无绝对化用语
+ok 16 - T16 合规口径逐字：噪音/循环带「（实验室）」，脚注逐字，参数与 CSV 一致，无绝对化用语
+  ---
+  duration_ms: 3.3767
+  type: 'test'
+  ...
+# Subtest: T17 分镜表带入场转场：首镜 null，后 9 镜 kind/dir 轮转，时长 15 帧
+ok 17 - T17 分镜表带入场转场：首镜 null，后 9 镜 kind/dir 轮转，时长 15 帧
+  ---
+  duration_ms: 0.4125
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 173.3195

@@ -1,0 +1,5 @@
+commit 4107634c0cd7eabe9873da6191f53a50c4d6eed6
+Author: Cheng Mo <agent@local>
+Date:   Tue Dec 29 13:30:45 2026 +0800
+
+    feat: 12305 整题包 v1.0（TASK 三轮演进 + inputs 4 件 + 零依赖代码生成视频参考成品 + 24 条 rubric + PROVENANCE）

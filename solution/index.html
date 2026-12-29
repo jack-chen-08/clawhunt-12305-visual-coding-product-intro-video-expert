@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>承岳 CW-600 便携储能电源 · 产品介绍片 · 参考成品（代码生成视频）</title>
+<style>
+  :root { --bg:#0c1218; --panel:#141d26; --line:#24303c; --txt:#e8f1f6; --dim:#8fa3b3; --acc:#4fd1c5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif; }
+  header { padding:14px 24px 6px; }
+  h1 { margin:0; font-size:18px; }
+  .sub { color:var(--dim); font-size:12px; }
+  .wrap { display:grid; grid-template-columns: 1fr 300px; gap:16px; padding:10px 24px 26px; }
+  .stage-box { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px; }
+  canvas { width:100%; height:auto; display:block; border-radius:10px; background:#101c2c; }
+  #meta { margin-top:8px; color:var(--dim); font-size:12px; font-variant-numeric: tabular-nums; }
+  #cap { margin-top:4px; color:#fff; font-size:12px; }
+  #capen { color:var(--dim); font-size:12px; }
+  aside { display:flex; flex-direction:column; gap:10px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .card h3 { margin:0 0 8px; font-size:13px; color:var(--dim); font-weight:600; }
+  button { background:#1d2a36; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:7px 10px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--acc); }
+  #play { width:100%; font-weight:700; padding:10px; }
+  input[type=range] { width:100%; accent-color: var(--acc); }
+  .shots { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .shots button { padding:6px 4px; font-size:12px; }
+  .row { display:flex; gap:8px; margin-top:6px; }
+  .row button { flex:1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>承岳 CW-600 便携储能电源 · 产品介绍片（60s / 30fps / 1800 帧 / 10 镜）</h1>
+  <div class="sub">代码生成视频参考成品：时间轴纯函数 → 每帧状态 → Canvas 2D 渲染；镜间 0.5s 三类转场（溶解 / 推拉 / 擦除）、中英双字幕轨、双轴放电曲线数据驱动、确定性粒子、滚动数字，可暂停 / 拖拽 / ±1、±10 帧步进 / 导出当前帧与分镜表与双语 SRT。</div>
+</header>
+<div class="wrap" id="app">
+  <div class="stage-box">
+    <canvas id="stage" width="1280" height="720" aria-label="产品介绍动画画面"></canvas>
+    <div id="meta">帧 —</div>
+    <div id="cap">（无字幕）</div>
+    <div id="capen"></div>
+  </div>
+  <aside>
+    <div class="card">
+      <h3>播放控制（← → ±1 帧 · Shift+← → 或 PgUp/PgDn ±10 帧 · Home/End）</h3>
+      <button id="play">播放</button>
+      <input id="scrub" type="range" min="0" max="1799" value="0" step="1" aria-label="帧进度">
+      <div class="row"><button id="prev1">−1 帧</button><button id="next1">+1 帧</button></div>
+      <div class="row"><button id="prev10">−10 帧</button><button id="next10">+10 帧</button></div>
+      <div class="row"><button id="first">首帧</button><button id="last">末帧</button></div>
+    </div>
+    <div class="card">
+      <h3>分镜跳转（10 镜）</h3>
+      <div class="shots">
+        <button data-jump="0">1 品牌开场</button><button data-jump="1">2 痛点</button>
+        <button data-jump="2">3 产品亮相</button><button data-jump="3">4 接口一览</button>
+        <button data-jump="4">5 三大技术点</button><button data-jump="5">6 对比</button>
+        <button data-jump="6">7 放电曲线</button><button data-jump="7">8 温控安全</button>
+        <button data-jump="8">9 参数与价格</button><button data-jump="9">10 结尾 CTA</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>导出</h3>
+      <div class="row"><button id="png">当前帧 PNG</button><button id="shots">分镜表 JSON</button></div>
+      <div class="row"><button id="srt">字幕 SRT（中）</button><button id="srt-en">字幕 SRT（英）</button></div>
+    </div>
+  </aside>
+</div>
+<script type="module" src="./src/app.mjs"></script>
+</body>
+</html>

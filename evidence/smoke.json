@@ -1,0 +1,95 @@
+{
+ "meta0": "帧 0 / 1799 · 0.000s · S01 品牌开场 · 卖点 0/2 · 转场 —",
+ "data_loaded": true,
+ "particles_at_0": 18,
+ "counter_at_1500": 600,
+ "beats_at_1560": 4,
+ "meta_900": "帧 900 / 1799 · 30.000s · S06 对比 · 卖点 1/3 · 转场 —",
+ "cap_900": "换掉一台油机，噪音 52dB(A)（实验室）",
+ "capen_900": "Replace a fuel generator, 52dB(A) noise (lab)",
+ "d900_len": 893766,
+ "same_frame_same_pixels": true,
+ "frame0_differs_from_900": true,
+ "trans": {
+  "f119": {
+   "active": false,
+   "mix": 0,
+   "kind": null,
+   "dir": null,
+   "fromSceneIndex": -1
+  },
+  "f127": {
+   "active": true,
+   "mix": 0.4667,
+   "kind": "dissolve",
+   "dir": null,
+   "fromSceneIndex": 0
+  },
+  "f300": {
+   "active": true,
+   "mix": 0,
+   "kind": "slide",
+   "dir": null,
+   "fromSceneIndex": 1
+  },
+  "f307": {
+   "active": true,
+   "mix": 0.4667,
+   "kind": "slide",
+   "dir": null,
+   "fromSceneIndex": 1
+  },
+  "f315": {
+   "active": false,
+   "mix": 0,
+   "kind": "slide",
+   "dir": null,
+   "fromSceneIndex": -1
+  },
+  "f480": {
+   "active": true,
+   "mix": 0,
+   "kind": "wipe",
+   "dir": "ltr",
+   "fromSceneIndex": 2
+  },
+  "f487": {
+   "active": true,
+   "mix": 0.4667,
+   "kind": "wipe",
+   "dir": "ltr",
+   "fromSceneIndex": 2
+  },
+  "f1050": {
+   "active": true,
+   "mix": 0,
+   "kind": "wipe",
+   "dir": "ttb",
+   "fromSceneIndex": 5
+  }
+ },
+ "d127_len": 542906,
+ "d307_len": 557714,
+ "d487_len": 670758,
+ "play_advanced_frames": 28,
+ "play_scene_at_stop": "对比",
+ "after_jump_meta": "帧 870 / 1799 · 29.000s · S06 对比 · 卖点 0/3 · 转场 slide 0",
+ "after_scrub_meta": "帧 450 / 1799 · 15.000s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_next_meta": "帧 451 / 1799 · 15.033s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_arrow_meta": "帧 450 / 1799 · 15.000s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_shift_arrow_meta": "帧 460 / 1799 · 15.333s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_pgdn_meta": "帧 470 / 1799 · 15.667s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_prev10_meta": "帧 460 / 1799 · 15.333s · S03 产品亮相 · 卖点 2/2 · 转场 —",
+ "after_home_meta": "帧 0 / 1799 · 0.000s · S01 品牌开场 · 卖点 0/2 · 转场 —",
+ "after_end_meta": "帧 1799 / 1799 · 59.967s · S10 结尾 CTA · 卖点 1/1 · 转场 —",
+ "hash": "6a0ea17e",
+ "srt_head": "1 / 00:00:00,000 --> 00:00:04,000 / 承岳 CW-600 便携储能电源",
+ "srt_en_head": "1 / 00:00:00,000 --> 00:00:04,000 / Chengyue CW-600 portable power station",
+ "shots_len": 10,
+ "export_buttons": 4,
+ "reload_same_pixels": true,
+ "scroll_w": 1400,
+ "js_errors": [],
+ "fails": [],
+ "result": "PASS"
+}
